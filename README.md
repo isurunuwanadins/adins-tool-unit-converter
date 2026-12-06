@@ -1,2 +1,7 @@
-# adins-tool-unit-converter
-Unified Unit, Currency &amp; Crypto Converter (tool) — Managed by Adins CMS Studio
+# Unified Unit, Currency & Crypto Converter
+
+- Type: `tool`
+- Slug: `unit-converter`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
